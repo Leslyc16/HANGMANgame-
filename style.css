@@ -1,0 +1,94 @@
+body {
+text-align: center;
+font-family: Arial;
+}
+
+/* Gallows */
+#gallows {
+position: relative;
+width: 120px;
+height: 220px;
+margin: 20px auto;
+border-left: 5px solid black;
+border-top: 5px solid black;
+}
+
+#rope {
+width: 2px;
+height: 30px;
+background: black;
+position: absolute;
+left: 80px;
+}
+
+/* Figure */
+#figure {
+position: absolute;
+transform-origin: top center;
+}
+
+/* Parts */
+.part {
+display: none;
+position: absolute;
+background: black;
+}
+
+/* Head */
+#head {
+width: 30px;
+height: 30px;
+border-radius: 50%;
+top: 30px;
+left: 65px;
+}
+
+/* Body */
+#body {
+width: 4px;
+height: 50px;
+top: 60px;
+left: 80px;
+}
+
+/* Arms */
+#leftArm {
+width: 40px;
+height: 4px;
+top: 70px;
+left: 40px;
+}
+
+#rightArm {
+width: 40px;
+height: 4px;
+top: 70px;
+left: 80px;
+}
+
+/* Legs */
+#leftLeg {
+width: 4px;
+height: 40px;
+top: 110px;
+left: 70px;
+}
+
+#rightLeg {
+width: 4px;
+height: 40px;
+top: 110px;
+left: 90px;
+}
+
+/* Falling animation */
+.fall {
+transform: rotate(90deg) translateY(100px);
+transition: 1s;
+}
+
+/* Word */
+#word {
+font-size: 30px;
+letter-spacing: 10px;
+}
